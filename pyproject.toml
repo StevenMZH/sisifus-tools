@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sisifus-tools"
+version = "0.0.1"
+description = ""
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
+authors = [
+  { name = "Steven Mendoza" }
+]
+keywords = []
+
+dependencies = [
+  "click==8.2.1",
+  "colorama==0.4.6",
+  "inquirerpy==0.3.4",
+  "pfzy==0.3.4",
+  "prompt_toolkit==3.0.51",
+  "PyYAML==6.0.2",
+  "wcwidth==0.2.13"
+]
+
+[project.urls]
+Homepage = "https://github.com/steven-mendoza-h/sisifus-tools.git"
+Documentation = "https://github.com/steven-mendoza-h/sisifus-tools.git"
+Source = "https://github.com/steven-mendoza-h/sisifus-tools.git"
+Issues = "https://github.com/steven-mendoza-h/sisifus-tools.git"
+
+[project.scripts]
+temple = "sisifus.cli:main"
+
+[tool.setuptools.packages.find]
+exclude = ["tests*", "docs*", "workspace*", "venv*"]
